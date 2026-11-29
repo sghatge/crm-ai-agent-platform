@@ -3,6 +3,9 @@ from datetime import datetime
 import pandas as pd
 import streamlit as st
 
+# OPSFORGE_CHAPTER_ART: canonical chapter artwork shared with GitHub README and LinkedIn
+st.image("https://raw.githubusercontent.com/sghatge/crm-ai-agent-platform/main/assets/linkedin/05-self-optimising-tests.svg", use_container_width=True, caption="OPSFORGE Chapter 05 · Self-Optimising Test Loop")
+
 st.set_page_config(page_title="CRM AI Agent Platform", page_icon="🧭", layout="wide")
 
 AGENTS = {
