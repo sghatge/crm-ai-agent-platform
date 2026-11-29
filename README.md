@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/portfolio/repo-card.svg" width="520" alt="crm ai agent platform bespoke project visual">
+<img src="assets/linkedin/05-self-optimising-tests.svg" width="720" alt="crm ai agent platform bespoke project visual — OPSFORGE LinkedIn showcase">
 
 **INDEPENDENT ENGINEERING PORTFOLIO · CRM AI AGENT PLATFORM**
 
